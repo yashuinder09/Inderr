@@ -201,7 +201,6 @@
 /* Home ele-3 */
 
 .Home-ele-3{
-    background-color: red;
     padding: 10px;
     display: flex;
     align-items: center;
@@ -210,31 +209,37 @@
 
 }
 .H-ele-3-product{
-    background-color: green;
+    background-color:rgb(209, 203, 203);
     margin: 5px;
     
     
+}
+.H-ele-3-product img{
+    height: 50px;
+
 }
 #h-3-main{
     height:150px;
+    width: 150px;
+    object-fit: cover;
     background-color: blue;
     margin: 5px;
 
 
 }
-.H-3-logo{
+.H-3-btn{
+    margin: 5px;
     display: flex;
-    align-items: center;
     justify-content: center;
-    gap: 30px;
-}
-.H-ele-3-product img{
-    background-color: blue;
-    height: 30px;
-    margin: 5px;
+    align-items: center;
 
-    
 }
+.H-3-btn button{
+    background-color: green;
+    padding: 10px;
+    color: white;
+}
+
 .H-3-P{
     display: flex;
     justify-content: center;
@@ -246,3 +251,32 @@
         flex-direction: column;
     }
 }
+
+.Home-3{
+    display: flex;
+    text-align: center;
+
+
+
+
+    align-items: center;
+    justify-content: center;
+
+}
+.Home-3-img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+.Home-3-img img{
+    height: 200px;
+    background-color: blue;
+    margin:5px;
+    border-radius: 15px;
+
+}
+
+
+
